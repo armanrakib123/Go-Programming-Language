@@ -1,6 +1,6 @@
-# GO FAANG Software Engineering — সম্পূর্ণ বাংলা রোডম্যাপ ও কোড হ্যান্ডবুক
+# GO Software Engineering — সম্পূর্ণ বাংলা রোডম্যাপ ও কোড হ্যান্ডবুক
 
-> **লক্ষ্য:** শূন্য থেকে Google / FAANG-লেভেল Software Engineer (Go Backend, Distributed Systems, System Design, DSA & Competitive Programming, Production Projects) হওয়ার সম্পূর্ণ এবং প্র্যাকটিক্যাল গাইড।
+> **লক্ষ্য:** শূন্য থেকে Software Engineer (Go Backend, Distributed Systems, System Design, DSA & Competitive Programming, Production Projects) হওয়ার সম্পূর্ণ এবং প্র্যাকটিক্যাল গাইড।
 
 ---
 
